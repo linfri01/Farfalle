@@ -4,18 +4,5 @@
 # <https://doi.org/10.5061/dryad.dv41ns25c>
 
 ### GITHUB ####
-# per escludere i file che non devono andare su github
-file.create(".gitignore")
-
-writeLines(c(
-  ".Rhistory",
-  ".RData",
-  ".Rproj.user/",
-  "data/data_raw/",
-  "data/data_clean/"
-), ".gitignore")
-
-########aaaaaaaaa
-
-system("git push origin master")
-
+system("git remote add origin https://github.com/linfri01/Farfalle.git")
+system("git remote -v", intern = TRUE)
