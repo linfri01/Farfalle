@@ -5,3 +5,17 @@
 
 ### GITHUB ####
 # per escludere i file che non devono andare su github
+file.create(".gitignore")
+
+writeLines(c(
+  ".Rhistory",
+  ".RData",
+  ".Rproj.user/",
+  "data/data_raw/",
+  "data/data_clean/"
+), ".gitignore")
+
+########aaaaaaaaa
+
+system("git push origin master")
+
