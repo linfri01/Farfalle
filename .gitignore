@@ -1,0 +1,9 @@
+.Rhistory
+.RData
+.Rproj.user/
+data/data_raw/
+data/data_clean/
+.Rproj.user
+.httr-oauth
+.DS_Store
+.quarto
